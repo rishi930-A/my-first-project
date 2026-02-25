@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.game {
+    width: 300px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: white;
+    color: black;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.cell:hover {
+    background: #ddd;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
